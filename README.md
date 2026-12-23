@@ -15,7 +15,8 @@ Cada versión guarda sus propios datos. Para pasar de una a otra: *Guardar copia
 - Tarjetas con cierre, vencimiento y resumen pagado o pendiente.
 - Compras en cuotas con el mes de cada una y hasta cuándo se pagan.
 - Gastos de otras personas aparte, con lo que falta que devuelvan.
-- Proyección de los próximos 12 meses.
+- Proyección de los próximos 12 meses y simulador de compras en cuotas.
+- Evolución de ingresos y gastos, con promedios y gastos por categoría.
 - Avisos de vencimiento en la app de Android.
 - Tema oscuro o claro y botón para ocultar los importes.
 
