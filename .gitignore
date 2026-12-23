@@ -1,0 +1,4 @@
+LLAVE_*
+*.jks
+build/
+.gradle/

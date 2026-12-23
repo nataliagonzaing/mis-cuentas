@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Mis cuentas</string>
+    <color name="fondo">#050F11</color>
+    <style name="Tema" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:statusBarColor">@color/fondo</item>
+        <item name="android:navigationBarColor">@color/fondo</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

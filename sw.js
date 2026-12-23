@@ -1,6 +1,6 @@
 // Guarda la app en el celular para que abra sin internet.
 // Al publicar cambios, subir el número de versión.
-const V = 'mis-cuentas-8';
+const V = 'mis-cuentas-9';
 const FILES = ['./', 'index.html', 'font.css', 'manifest.json', 'icon-192.png', 'icon-512.png',
   'logos/galicia.png', 'logos/uala.png', 'logos/personalpay.png', 'logos/naranjax.png', 'logos/mercadopago.png', 'logos/provincia.png', 'logos/nacion.png', 'logos/macro.png', 'logos/hipotecario.png', 'logos/ciudad.png', 'logos/cabal.png', 'logos/maestro.png', 'logos/mastercard.png', 'logos/amex.png', 'logos/visa.png', 'logos/brubank.png', 'logos/patagonia.png', 'logos/supervielle.png', 'logos/icbc.png', 'logos/credicoop.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
